@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Song Edit with Ritesh</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<header>
+  <div class="brand">
+    <div class="logo">♫</div>
+
+    <div>
+      <h1>Song Edit</h1>
+      <p>with Ritesh</p>
+    </div>
+  </div>
+
+  <div class="badge">AI VOCAL REMOVER</div>
+</header>
+
+
+<main>
+
+  <section class="hero">
+
+    <div class="tag">
+      ✨ AI AUDIO STUDIO
+    </div>
+
+    <h2>
+      Remove the voice.<br>
+      <span>Keep the music.</span>
+    </h2>
+
+    <p class="subtitle">
+      Upload any audio file and AI will separate the vocals
+      from the instrumental music.
+    </p>
+
+  </section>
+
+
+  <section
+    class="upload"
+    id="dropZone"
+  >
+
+    <input
+      type="file"
+      id="fileInput"
+      accept="audio/*"
+      hidden
+    >
+
+    <div class="uploadIcon">
+      🎧
+    </div>
+
+    <h3>Upload your song</h3>
+
+    <p>
+      Drag & drop your audio here
+      <br>
+      or choose a file
+    </p>
+
+    <button id="chooseBtn">
+      Choose Song
+    </button>
+
+    <small>
+      MP3 • WAV • FLAC • M4A • OGG
+    </small>
+
+  </section>
+
+
+  <section
+    class="fileBox"
+    id="fileBox"
+    hidden
+  >
+
+    <div class="songIcon">
+      🎵
+    </div>
+
+    <div class="fileInfo">
+      <strong id="fileName">
+        song.mp3
+      </strong>
+
+      <span id="fileSize">
+        0 MB
+      </span>
+    </div>
+
+    <button id="removeBtn">
+      ×
+    </button>
+
+  </section>
+
+
+  <button
+    id="processBtn"
+    class="processBtn"
+    disabled
+  >
+    ✨ Remove Vocals with AI
+  </button>
+
+
+  <section
+    class="processing"
+    id="processing"
+    hidden
+  >
+
+    <div class="loader"></div>
+
+    <h3>AI is processing your song</h3>
+
+    <p>
+      Separating vocals from instrumental...
+    </p>
+
+    <div class="progress">
+      <div></div>
+    </div>
+
+  </section>
+
+
+  <section
+    class="result"
+    id="result"
+    hidden
+  >
+
+    <div class="success">
+      ✓
+    </div>
+
+    <h3>Instrumental Ready!</h3>
+
+    <p>
+      Vocals have been removed from your song.
+    </p>
+
+
+    <div class="player">
+
+      <div class="music">
+        🎶
+      </div>
+
+      <div class="track">
+        <strong>Instrumental Music</strong>
+        <span>Vocals removed</span>
+      </div>
+
+      <audio
+        id="audioPlayer"
+        controls
+      ></audio>
+
+    </div>
+
+
+    <a
+      id="downloadBtn"
+      class="download"
+      download
+    >
+      ⬇ Download Instrumental MP3
+    </a>
+
+  </section>
+
+</main>
+
+
+<footer>
+  Song Edit with Ritesh • AI Audio Studio
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
